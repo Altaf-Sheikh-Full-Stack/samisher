@@ -26,13 +26,17 @@ const Image = ({
 }: ImageProps) => {
     const [isHighResLoaded, setIsHighResLoaded] = useState(false);
 
+    // Whenever the high-res URL changes (tab switch), reset to low-res first so
+    // the placeholder shows while the new high-res image loads. No caching —
+    // every tab switch reloads the high-res image fresh.
     useEffect(() => {
-        // If both URLs are the same, no need to preload.
-        if (lowRes === highRes) {
-            setIsHighResLoaded(true);
-            return;
-        }
+        setIsHighResLoaded(false);
+    }, [highRes]);
 
+    // Preload the high-res image whenever it changes. Always wait for the
+    // actual image load before revealing high-res — even when lowRes === highRes
+    // (as in Process.tsx where both point to the same URL).
+    useEffect(() => {
         const image = new window.Image();
 
         image.src = highRes;
@@ -42,7 +46,7 @@ const Image = ({
         };
 
         image.onerror = () => {
-            // Keep showing the low-res image if high-res fails.
+            // Keep showing the low-res image if high-res fails to load.
             setIsHighResLoaded(false);
         };
 
@@ -50,7 +54,7 @@ const Image = ({
             image.onload = null;
             image.onerror = null;
         };
-    }, [highRes, lowRes]);
+    }, [highRes]);
 
     const containerStyle: React.CSSProperties = {
         width,
@@ -75,7 +79,7 @@ const Image = ({
                     isHighResLoaded ? "Image-low-hidden" : ""
                 }`}
                 style={imageStyle}
-                loading={priority ? "eager" : "lazy"}
+                loading="eager"
                 decoding="async"
             />
 
