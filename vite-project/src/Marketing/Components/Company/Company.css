@@ -1,153 +1,43 @@
 .Company {
-  display: flex;
-  flex-direction: column;
-  justify-self: center;
-  gap: 38px;
-  padding: 50px !important;
-  width: 100%;
-  padding-block: 100px !important;
-}
-.Company-Intro {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-}
-
-.Company-Intro-Image {
-  display: flex;
-}
-
-.Company-Intro-Image img {
-  height: 50px;
-  width: 50px;
-  margin: -10px;
-  border-radius: 50px;
-}
-
-.Company-Intro > span {
-  color: #6d28d9;
-  font:
-    800 11px/1 Inter,
-    sans-serif;
-  letter-spacing: 0.12em;
-}
-.Company-Intro h2 {
-  color: #172033 !important;
-  font-size: clamp(32px, 4vw, 48px) !important;
-  letter-spacing: -0.045em;
-}
-.Company-Intro p {
-  color: #667085 !important;
-  font-size: 17px !important;
-  font-weight: 400 !important;
-  line-height: -0.045em;
-}
-
-.Company-Img {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(150px, 1fr));
-  justify-content: space-evenly;
-  gap: 16px;
-  width: 100%;
-}
-
-.Company-Img article {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
+   display: flex;
+  gap: 1em;
+  overflow-x: auto;
+  /* width: 100%; */
   padding: 20px;
 }
 
-.Company-Info {
-  padding: 24px;
-  /* border: 1px solid #e5e7eb; */
-  /* border-radius: 14px; */
-  min-height: 148px;
-  background: #fff;
-  transition:
-    transform 160ms ease,
-    box-shadow 160ms ease;
-  cursor: default;
+.Company-Card{
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 40%;
+  padding: 40px;
+  scroll-snap-align: start;
+  box-shadow: rgba(0, 0, 0, 0.06) 0px 2px 4px 0px inset !important;
+  justify-content: space-between;
+  gap: 50px ;
+  border-radius: 20px;
 }
 
-.Company-Info img {
-  display: block;
-  max-width: 100%;
-  height: auto;
+.Company-Card-Info{
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.Company-Info:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.1);
-}
-.Company-Quote {
-  display: none;
-}
-.Company-Info:hover .Company-Quote {
-  display: block;
-  position: absolute;
-  inset: 0;
-  padding: 22px;
-  border-radius: 14px;
-  background: #ffffff;
-  color: #000000;
-}
-.Company-Info {
-  position: relative;
-}
-.Company-Quote p {
-  margin: 0 0 14px;
-  font:
-    500 13px/1.55 Inter,
-    sans-serif;
-}
-.Company-Quote strong,
-.Company-Quote small {
-  display: block;
-  font:
-    700 12px/1.4 Inter,
-    sans-serif;
-}
-.Company-Quote small {
-  color: #696969;
-  font-weight: 400;
+
+.Company-Card-Info-Milestone{
+  display: flex;
+  gap: 10px;
 }
 
-@media (max-width: 900px) {
-  .Company-Img {
-    grid-template-columns: repeat(2, minmax(150px, 1fr));
-  }
+.Company-Card-Info-People{
+  display: flex;
+  gap: 10px;
+  align-items: center;
 }
 
-@media (max-width: 520px) {
-  .Company {
-    margin: auto;
-  }
-
-  .Company-Intro {
-    flex-direction: column !important;
-    /* background-color: red !important; */
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-  }
-
-  .Company-Img {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  .Company-Info {
-    min-height: 90px;
-    padding: 12px;
-    border-radius: 12px;
-  }
-
-  .Company-Info img {
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-  }
+.Company-Card-Info-People img{
+  border-radius: 50%;
+  
 }

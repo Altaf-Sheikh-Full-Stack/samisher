@@ -7,55 +7,88 @@ import img6 from '../../../assets/Company/cognition.svg'
 import img7 from '../../../assets/Company/cursor.png'
 import img8 from '../../../assets/Company/deel.png'
 
+import people1 from '../../../assets/People/image 125.webp'
+import people2 from '../../../assets/People/image 126.webp'
+import people3 from '../../../assets/People/image 127.webp'
+import people4 from '../../../assets/People/image 128.webp'
+import people5 from '../../../assets/People/image 129.webp'
+import people6 from '../../../assets/People/image 130.webp'
+import people7 from '../../../assets/People/image 131.webp'
+import people8 from '../../../assets/People/image 132.webp'
 
-const CompanyData = [
+interface CompanyDataType {
+  Img: string;
+  Data: string;
+  Name: string;
+  Company: string;
+  people: string;
+  milestone:[string, string]
+}
+
+const CompanyData: CompanyDataType[] = [
   {
     Img: img1,
     Data: 'Generated 250+ bookings in six months and built a $1,000,000 sales pipeline.',
-    Name: 'Altaf Sheikh',
-    Company: 'Founder & CEO, The Blue',
+    Name: 'Sid Sijbrandij',
+    Company: 'Founder & CEO, GitLab',
+    people: people1,
+    milestone:['250+','$100k']
   },
   {
     Img: img2,
     Data: 'Improved our lead conversion by 42% within three months—highly recommend.',
-    Name: 'Maya Patel',
-    Company: 'VP Growth, ClearForm',
+    Name: 'Howie Liu',
+    Company: 'CEO of Airtable',
+    people: people2,
+    milestone:['42%','$0']
   },
   {
     Img: img3,
     Data: 'Their team delivered consistent, measurable results for our campaigns.',
-    Name: 'Jonas Meyer',
-    Company: 'Head of Marketing, BrightEdge',
+    Name: 'Frank Slootman',
+    Company: 'CEO of Akamai',
+    people: people3,
+    milestone:['0%','$0']
   },
   {
     Img: img4,
     Data: 'Reduced customer acquisition cost by 28% while increasing volume.',
-    Name: 'Sofia Alvarez',
-    Company: 'Marketing Director, Nova Health',
+    Name: 'Clay Smith',
+    Company: 'CEO of Clay',
+    people: people4,
+    milestone:['28%','$0']
   },
   {
     Img: img5,
     Data: 'Excellent collaboration and clear reporting—a reliable partner.',
     Name: 'David Kim',
     Company: 'Co-founder, PeakOps',
+    people: people5,
+    milestone:['0%','$0']
   },
   {
     Img: img6,
     Data: 'Helped us scale from pilot to full rollout with strong ROI.',
-    Name: 'Priya Rao',
-    Company: 'Product Lead, FlowMetrics',
+    Name: 'Scott Wu',
+    Company: 'CEO of Cognition',
+    people: people6,
+    milestone:['0%','$0']
   },
   {
     Img: img7,
     Data: 'Thoughtful strategy and execution — delivered above expectations.',
-    Name: 'Liam O\u2019Connor',
-    Company: 'Head of Sales, GreenChips',
+    Name: 'Michael Truell',
+    Company: 'CEO of Cursor',
+    people: people7,
+    milestone:['0%','$0']
   },
   {
     Img: img8,
     Data: 'Reliable, data-driven approach that increased retention and LTV.',
-    Name: 'Nora Svensson',
-    Company: 'Customer Success, Prism Billing',
+    Name: 'Alex Bouaziz',
+    Company: 'CEO of Deel',
+    people: people8,
+    milestone:['sad', 'asd']
   },
 ]
 

@@ -1,62 +1,59 @@
 .Price {
-  display: grid;
-  grid-template-columns: 50% 50%;
-  grid-template-areas:
-    "box1 box2"
-    "box3 box4";
-    padding-top: 50px;
-}
-.PriceGrid {
-  grid-area: box3;
   display: flex;
-  justify-content: center !important;
-  align-items: center !important;
+  width: 100%;
   padding: 20px;
-  margin: 20px;
-  margin-right: 0px;
-}
-
-.PriceInput {
-  display: flex;
-  justify-content: start;
-  align-items: end;
-  margin-left: 20px;
-}
-
-.PriceInput select {
-  height: 50px !important;
-  width: 120px !important;
-  font-size: 20px;
-  border: none;
-  padding: 10px;
-  /* border-radius: 100px; */
-}
-
-.PriceNumber {
-  display: flex;
   justify-content: center;
   align-items: center;
-  /* height: 100px; */
-  margin: 20px;
-  padding: 30px;
-  margin-bottom: 0px;
 }
 
-.PriceGrid1 {
-  grid-area: box4;
+.Price-Right {
+  width: 50%;
   display: flex;
-  justify-content: start;
-  align-items: start;
-  padding: 20px;
-  margin: 20px;
-  margin-left: 0px;
   flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 
-.PriceList {
+
+.Price-Left {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.Price-Left-Child {
   display: flex;
   flex-direction: column;
+  gap: 10px;
+}
+
+.Price-Right-Child {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Price-Left-Child-1,
+.Price-Left-Child-2 {
+  display: flex;
   gap: 20px;
-  padding: 0px;
-  margin: 0px;
+  align-items: center;
+}
+
+
+.Price-Left-Child-1-Child img,
+.Price-Left-Child-2-Child img {
+  margin-right: -10px;
+  border-radius: 50px;
+
+}
+
+.Price-Left-Child-1-Child img:hover {
+  transform: scale(1.1);
+}
+
+.Price-Left-Child-2-Child img:hover {
+  transform: scale(1.1);
 }

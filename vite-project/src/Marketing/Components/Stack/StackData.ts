@@ -14,11 +14,11 @@ export interface ServiceItem {
 
 export const services: ServiceItem[] = [
     {
-        name: 'Zeno',
+        name: 'Google ads',
         icon: img1
     },
     {
-        name: 'Alto',
+        name: 'Meta Ads',
         icon: img2
         
     },

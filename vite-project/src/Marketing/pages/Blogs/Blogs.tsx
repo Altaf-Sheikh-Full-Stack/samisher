@@ -7,6 +7,7 @@ import { getSanityClient } from '../../sanity/client'
 import { postsQuery } from '../../sanity/queries'
 import { formatDate, urlFor } from '../../sanity/helpers'
 import './Blogs.css'
+import Text from '../../../Design/Texts/Text'
 
 const FALLBACK_IMAGE = 'https://samisher.com/S.svg'
 
@@ -128,9 +129,9 @@ function FeaturedPost({ post }: { post: PostCard }) {
         <PostImage post={post} width={960} height={640} />
       </div>
       <div className="featured-body">
+        <Text textType='H3' font='Geist' color='Black' weight='500'>{post.title}</Text>
+        {post.excerpt && <Text textType="H6" >{post.excerpt}</Text>}
         <PostMeta post={post} />
-        <h2>{post.title}</h2>
-        {post.excerpt && <p className="featured-excerpt">{post.excerpt}</p>}
         <AuthorByline post={post} />
       </div>
     </Link>
@@ -157,13 +158,11 @@ export default function Blogs() {
 
   return (
     <>
-      <Banner />
+      {/* <Banner /> */}
       <Navbar />
       <section className="Blogs">
         <header className="blogs-intro">
-          <span className="chip">Blog</span>
-          <h1>Sales playbooks that deliver results.</h1>
-          <p>Practical guides on outbound sales and pipeline growth.</p>
+          <Text font='Geist' textType='H4' >Sales framework <br/> and playbooks</Text>
         </header>
 
         {posts.length === 0 ? (

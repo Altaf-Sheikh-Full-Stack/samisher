@@ -23,30 +23,32 @@ interface TestimonialsProps {
 
 const TestimonialsData: TestimonialsProps[] = [
     
-    {
-        tital:'Financial-services outbound combining high-volume cold email and calling to reach RIA advisors',
-        logo:img,
-        thumbnail:outcome1,
-        highlight:['2x', '-7'],
-        outcome:['Outreach', 'Headcount'],
-        userImg:user,
-        userName:'W. Troy Rudd',
-        testimonials:'Improved our lead conversion by 42% within three months—highly recommend!',
-        role:'Founder and CEO - AECOM'
-    },
+   
 
     {
-        tital:'A GTM engine built from zero across cold email, calling, account scoring, and full-market mapping.',
+        tital:'Built a $1M sales pipeline in just two months through a fully managed outbound sales engine.',
         logo:img1,
         thumbnail:outcome,
-        highlight:['$100K', '50+'],
+        highlight:['$1M', '50+'],
         outcome:['Pipline generated', 'Meeting Booked'],
         userImg:user1,
         userName:'Robert Chvátal',
-        testimonials:'Generated 250+ bookings in six months and built a $1,000,000 sales pipeline.',
+        testimonials:'Samisher has been a trusted partner in our growth. Their outbound expertise helped us build a $1M pipeline in just six months. Highly recommended.',
         role:'CEO - allwyn'
         
-    }
+    },
+
+     {
+        tital:'Improved lead conversion by 94%, driving measurable revenue growth.',
+        logo:img,
+        thumbnail:outcome1,
+        highlight:['1.9x', '-0.7x'],
+        outcome:['Conversion', 'Cost'],
+        userImg:user,
+        userName:'W. Troy Rudd',
+        testimonials:'Samisher has been instrumental in our sales success. Their strategic outbound approach improved our lead conversion by 42%, resulting in significant revenue growth.',
+        role:'Founder and CEO - AECOM'
+    },
 ]
 
 export default TestimonialsData

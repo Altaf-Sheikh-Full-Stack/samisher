@@ -1,64 +1,64 @@
-import { useMemo, useState } from 'react'
+
+import Button from "../../../Design/Button/Button"
 import Container from "../../../Design/Container/Container"
 import Text from "../../../Design/Texts/Text"
-import PriceData from './Data'
 import './Price.css'
 
+import Bot1 from '../../../assets/Hero/Bot/Component 23.svg'
+import Bot2 from '../../../assets/Hero/Bot/Component 24.svg'
+import Bot3 from '../../../assets/Hero/Bot/Component 25.svg'
+import Bot4 from '../../../assets/Hero/Bot/Component 26.svg'
+
+import Human1 from '../../../assets/Hero/Humen/frame_2_1x.webp'
+import Human2 from '../../../assets/Hero/Humen/frame_3_1x.webp'
+import Human3 from '../../../assets/Hero/Humen/frame_4_1x.webp'
+import Human4 from '../../../assets/Hero/Humen/frame_5_1x.webp'
 
 const Price = () => {
-    const [selectedProduct, setSelectedProduct] = useState(PriceData[0].product)
-
-    const selectedPlan = useMemo(
-        () => PriceData.find((plan) => plan.product === selectedProduct) ?? PriceData[0],
-        [selectedProduct],
-    )
-
-    const leftItems = selectedPlan.item.slice(0, Math.ceil(selectedPlan.item.length / 2))
-    const rightItems = selectedPlan.item.slice(Math.ceil(selectedPlan.item.length / 2))
-
     return (
-        <Container className="Price" color="White">
-            <Container className='PriceInput' style={{ gridArea: 'box1' }}>
-                <label className="PriceSelector" aria-label="Select a plan">
-                    {/* <span className="PriceSelectorDot" aria-hidden="true" /> */}
-                    <select
-                        value={selectedProduct}
-                        onChange={(event) => setSelectedProduct(event.target.value)}
-                        className="PriceSelect"
-                        aria-label="Choose product"
-                    >
-                        {PriceData.map((plan) => (
-                            <option key={plan.product} value={plan.product}>
-                                {plan.product}
-                            </option>
-                        ))}
-                    </select>
-                </label>
+        <Container className="Price" >
+            <Container className="Price-Left">
+                <Container className="Price-Left-Child">
+                    <Container className="Price-Left-Child-1">
+                        <Container className="Price-Left-Child-1-Child" >
+                            <img src={Bot1} alt="" width={18} />
+                            <img src={Bot2} alt="" width={18} />
+                            <img src={Bot3} alt="" width={18} />
+                            <img src={Bot4} alt="" width={18} />
+                        </Container>
+                        <Text textType="Text" font="Geist" weight="500" color="Black">Million of Agents</Text>
+                    </Container>
+
+                    <Container className="Price-Left-Child-2">
+                        <Container className="Price-Left-Child-2-Child" >
+                            <img src={Human1} alt="" width={18} />
+                            <img src={Human2} alt="" width={18} />
+                            <img src={Human3} alt="" width={18} />
+                            <img src={Human4} alt="" width={18} />
+                        </Container>
+                        <Text textType="Text" font="Geist" weight="500" color="Black">Globle SDRs</Text>
+                    </Container>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">Outreach from 100+ Channels</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">USA, UK, Australia focused</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">(Email + Call + Ads + Reffreal + Social)</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">Unlimited warm leads</Text>
+                </Container> <br />
+                <Container className="Price-Right-Child">
+                    <Text textType="Text" font="Geist" weight="500" color="Black">$0 Upfront</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">$0 Montly or anually</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">Pay when deal closed</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">Dedicated sales Team</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">24/7 Support</Text>
+                </Container>
             </Container>
-            <Container style={{ gridArea: 'box2' }} color='Secondary' className='PriceNumber' >
-                <Text textType="H1" font="Onest" weight="700" color="Black" >
-                    {selectedPlan.price}
-                    <Text textType="H6" font="Onest" weight="500" color="Dark" > / {selectedPlan.paid}</Text>
+            <Container className="Price-Right">
+                <Text textType="H1" font="Onest" weight="800" color="Black" >
+                    $99 <span style={{fontSize:'16px', fontWeight:'400'}}>/Campaign</span>
                 </Text>
+                
+                <Button>Start Campaign ($500 Free Credit)</Button>
+                
             </Container>
-
-
-            <Container className="PriceGrid" color='Secondary' >
-                <ul className="PriceList">
-                    {leftItems.map((item) => (
-                        <Text textType="H6" font="Geist" weight="500" color="Black">{item}</Text>
-                    ))}
-                </ul>
-            </Container>
-            <Container color='Secondary' className="PriceGrid1">
-                <ul className="PriceList">
-                    {rightItems.map((item) => (
-                        <Text textType="H6" font="Geist" weight="500" color="Black">{item}</Text>
-                    ))}
-                </ul>
-            </Container>
-
-
         </Container>
     )
 }

@@ -27,8 +27,8 @@ const Testimonials = () => {
                         <Image highRes={data.logo} lowRes={data.logo} />
                     </Container>
                     <Container className="Testimonials-Card-3" >
-                        <Container color="Secondary" className="Testimonials-Card-3-Testimonial" >
-                            <Text    >{data.testimonials}</Text>
+                        <Container color="Transparent" className="Testimonials-Card-3-Testimonial" >
+                            <Text textType="Text" >"{data.testimonials}"</Text>
                         </Container>
                         <Container className="Testimonials-Card-3-UserInfo">
                             <Image  highRes={data.userImg} lowRes={data.userImg} height={40} width={40} />

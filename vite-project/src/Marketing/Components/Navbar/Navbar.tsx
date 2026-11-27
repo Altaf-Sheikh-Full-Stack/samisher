@@ -13,8 +13,6 @@ import Image from '../../../Design/Img/Img'
 import Container from '../../../Design/Container/Container'
 
 
-import iconsimage from '../../../assets/Hero/Bot/Component 23.svg'
-
 const Navbar = () => {
     const [mobileOpen, setMobileOpen] = useState(false)
     const [mobileServices, setMobileServices] = useState(false)
@@ -36,8 +34,8 @@ const Navbar = () => {
                             type="button"
                             className='Navbar-ServicesTrigger'
                         >
-                              <img height={25} width={25} src={iconsimage} alt="Samisher logo" />
-                            <Text color='Black' weight='400'>Product</Text>
+                            
+                            <Text color='Black' weight='400'>Compare to</Text>
                             <span className='Navbar-ServicesChevron' aria-hidden="true">⌄</span>
                         </button>
                         <ServicesMenu />
