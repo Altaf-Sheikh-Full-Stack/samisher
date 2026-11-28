@@ -6,7 +6,7 @@ import Section from "../../../Design/Container/Section/Section"
 import Box from '../../../Design/Container/Box/Box'
 import Text from '../../../Design/Texts/Text'
 import { NavLink } from "react-router";
-import ServicesMenu from './ServicesMenu'
+// import ServicesMenu from './ServicesMenu'
 import { services } from '../Stack/StackData'
 import logo from '/A.svg'
 import Image from '../../../Design/Img/Img'
@@ -33,7 +33,7 @@ const Navbar = () => {
 
                 <Box className='Navbar-Items'  >
                     
-                    <div className='Navbar-Services'>
+                    {/* <div className='Navbar-Services'>
                       
                         <button
                             type="button"
@@ -44,7 +44,7 @@ const Navbar = () => {
                             <span className='Navbar-ServicesChevron' aria-hidden="true">⌄</span>
                         </button>
                         <ServicesMenu />
-                    </div>
+                    </div> */}
                     <NavLink to="/" className={({ isActive }) => isActive ? 'is-active' : ''}>
                         <Text color='Black' weight='400' >Home</Text>
                     </NavLink>
@@ -70,14 +70,15 @@ const Navbar = () => {
 
             <Container className='Navbar-Mobile-Button-Container'>
                 <Box className='Navbar-Buttons'  >
-                    <Button style={{}} size='Large' variant='Secondary'>Login</Button>
-                    <Button size='Large' onClick={startRegistration}>Register</Button>
-                    <Button rounded='Round' size='Large'><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button>
+                    {/* <Button style={{}} size='Large' variant='Secondary'>Login</Button> */}
+                    <Button size='Large' onClick={startRegistration}>Dashboard</Button>
+                    {/* <Button rounded='Round' size='Large'><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button> */}
                 </Box>
 
                 <Box className={`Navbar-ButtonsMobile`}  >
-                    <Button style={{}} variant='Secondary'>Login</Button>
-                    <Button rounded='Round' ><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button>
+                    <Button  onClick={startRegistration}>Dashboard</Button>
+                    {/* <Button style={{}} variant='Secondary'>Login</Button> */}
+                    {/* <Button rounded='Round' ><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button> */}
                 </Box>
                 <button
                     type="button"
