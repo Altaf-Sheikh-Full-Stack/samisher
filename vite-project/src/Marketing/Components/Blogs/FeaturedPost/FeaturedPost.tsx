@@ -1,8 +1,8 @@
 import { Link } from "react-router"
-import PostImage from "./PostImage"
-import Text from "../../../Design/Texts/Text"
-import PostMeta from "./PostMeta"
-import AuthorByline from "./AuthorByline"
+import PostImage from "../PostImage/PostImage"
+import Text from "../../../../Design/Texts/Text"
+import PostMeta from "../PostMeta/PostMeta"
+import AuthorByline from "../AuthorByline/AuthorByline"
 
 
 interface PostCard {
@@ -23,7 +23,7 @@ interface PostCard {
 
 const FeaturedPost = ({ post }: { post: PostCard }) => {
     return (
-        <Link to={`/blogs/${post.slug}/`} className="featured">
+        <Link to={`/framework/${post.slug}/`} className="featured">
             <div className="featured-media">
                 <PostImage post={post} width={960} height={640} />
             </div>

@@ -135,7 +135,7 @@ export function meta({ data }: { data?: { post?: Post } }) {
   }
 
   const canonical =
-    post.seo?.canonicalUrl || `https://samisher.com/blogs/${post.slug}/`
+    post.seo?.canonicalUrl || `https://samisher.com/framework/${post.slug}/`
   const title = post.seo?.metaTitle || post.title
   const description = post.seo?.metaDescription || post.excerpt
   const ogAsset = post.seo?.ogImage?.assetId || post.mainImage?.assetId
@@ -174,7 +174,7 @@ function PostNotFound() {
         <h1>Post not found</h1>
         <p>
           This article doesn&apos;t exist or has been removed.{' '}
-          <Link to="/blogs/">Browse all posts →</Link>
+          <Link to="/framework/">Browse all posts →</Link>
         </p>
       </div>
     </section>
@@ -237,7 +237,7 @@ export default function BlogPost() {
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': post.seo?.canonicalUrl || `https://samisher.com/blogs/${post.slug}/`,
+      '@id': post.seo?.canonicalUrl || `https://samisher.com/framework/${post.slug}/`,
     },
   }
 
@@ -246,12 +246,12 @@ export default function BlogPost() {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://samisher.com/' },
-      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://samisher.com/blogs/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://samisher.com/framework/' },
       {
         '@type': 'ListItem',
         position: 3,
         name: post.title,
-        item: post.seo?.canonicalUrl || `https://samisher.com/blogs/${post.slug}/`,
+        item: post.seo?.canonicalUrl || `https://samisher.com/framework/${post.slug}/`,
       },
     ],
   }
@@ -270,7 +270,7 @@ export default function BlogPost() {
       <Navbar />
       <article className="Post">
         <header className="post-header">
-          <Link to="/blogs/" className="post-back">
+          <Link to="/framework/" className="post-back">
             ← All posts
           </Link>
           <h1>{post.title}</h1>
@@ -323,7 +323,7 @@ export default function BlogPost() {
             <span className="post-related-label">Keep reading</span>
             <div className="post-related-list">
               {post.related.map((rel) => (
-                <Link key={rel._id} to={`/blogs/${rel.slug}/`} className="post-related-item">
+                <Link key={rel._id} to={`/framework/${rel.slug}/`} className="post-related-item">
                   <span className="post-related-title">{rel.title}</span>
                   <span className="post-related-arrow" aria-hidden="true">
                     →

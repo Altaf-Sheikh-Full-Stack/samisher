@@ -19,7 +19,7 @@ interface ProcessData {
 const ProcessData: ProcessData[] = [
     {
         name: 'Revenue First approach',
-        title: 'Revenue First approach',
+        title: 'Revenue - Metric we care',
         body: 'da',
         img: [intent],
         alt: ['AI-powered lead generation workflow'],

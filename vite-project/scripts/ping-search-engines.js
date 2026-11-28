@@ -69,7 +69,7 @@ async function getUrls() {
   )
 
   return posts.map(({ slug, lastmod }) => ({
-    url: `${SITE_URL}/blogs/${slug}/`,
+    url: `${SITE_URL}/framework/${slug}/`,
     lastmod,
   }))
 }
@@ -94,7 +94,7 @@ async function getChangedUrls(urls) {
   // Homepage pings once; the blog index re-pings whenever any post changed,
   // so its card list gets refreshed in search results too.
   const homeUrl = `${SITE_URL}/`
-  const blogsIndex = `${SITE_URL}/blogs/`
+  const blogsIndex = `${SITE_URL}/framework/`
   const staticUrls = []
   if (cache[homeUrl] === undefined || process.env.PING_FORCE === '1') {
     staticUrls.push({ url: homeUrl, lastmod: new Date().toISOString() })
@@ -114,7 +114,7 @@ async function getChangedUrls(urls) {
 async function getDeletedUrls(currentUrls) {
   const cache = await readCache()
   const currentSet = new Set(currentUrls.map((u) => u.url))
-  const postPattern = new RegExp(`^${SITE_URL}/blogs/[^/]+/$`)
+  const postPattern = new RegExp(`^${SITE_URL}/framework/[^/]+/$`)
   return Object.keys(cache).filter((url) => postPattern.test(url) && !currentSet.has(url))
 }
 
@@ -242,8 +242,8 @@ async function main() {
     const deleted = await getDeletedUrls(allUrls)
 
     // The blog index lists the posts, so deletions must refresh it too.
-    if (deleted.length > 0 && !changed.some((u) => u.url === `${SITE_URL}/blogs/`)) {
-      changed.push({ url: `${SITE_URL}/blogs/`, lastmod: new Date().toISOString() })
+    if (deleted.length > 0 && !changed.some((u) => u.url === `${SITE_URL}/framework/`)) {
+      changed.push({ url: `${SITE_URL}/framework/`, lastmod: new Date().toISOString() })
     }
 
     if (changed.length === 0 && deleted.length === 0) {

@@ -1,7 +1,7 @@
 .Company {
    display: flex;
   gap: 1em;
-  overflow-x: auto;
+  overflow-x: hidden;
   /* width: 100%; */
   padding: 20px;
 }
@@ -12,7 +12,7 @@
   flex: 0 0 40%;
   padding: 40px;
   scroll-snap-align: start;
-  box-shadow: rgba(0, 0, 0, 0.06) 0px 2px 4px 0px inset !important;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px !important;
   justify-content: space-between;
   gap: 50px ;
   border-radius: 20px;
@@ -28,7 +28,7 @@
 
 .Company-Card-Info-Milestone{
   display: flex;
-  gap: 10px;
+  gap: 40px;
 }
 
 .Company-Card-Info-People{

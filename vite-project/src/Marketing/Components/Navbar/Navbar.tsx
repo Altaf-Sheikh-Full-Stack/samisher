@@ -52,7 +52,7 @@ const Navbar = () => {
                         <Text color='Black' weight='400' >Customer success</Text>
                     </NavLink>
 
-                    <NavLink to="/blogs/" className={({ isActive }) => isActive ? 'is-active' : ''}>
+                    <NavLink to="/framework/" className={({ isActive }) => isActive ? 'is-active' : ''}>
                         <Text color='Black' weight='400'>Framework</Text>
                     </NavLink>
                     {/* <NavLink to="/career/" className={({ isActive }) => isActive ? 'is-active' : ''}>
@@ -126,7 +126,7 @@ const Navbar = () => {
                     <NavLink to="/about/" onClick={() => setMobileOpen(false)}>
                         <Text color='Black'>Customer success</Text>
                     </NavLink>
-                    <NavLink to="/blogs/" onClick={() => setMobileOpen(false)}>
+                    <NavLink to="/framework/" onClick={() => setMobileOpen(false)}>
                         <Text color='Black'>Framework</Text>
                     </NavLink>
                     <NavLink to="/pricing/" onClick={() => setMobileOpen(false)}>

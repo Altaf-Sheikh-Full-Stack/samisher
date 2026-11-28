@@ -22,6 +22,7 @@ interface CompanyDataType {
   Name: string;
   Company: string;
   people: string;
+  number:[string, string]
   milestone:[string, string]
 }
 
@@ -32,7 +33,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'Sid Sijbrandij',
     Company: 'Founder & CEO, GitLab',
     people: people1,
-    milestone:['250+','$100k']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
   {
     Img: img2,
@@ -40,7 +42,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'Howie Liu',
     Company: 'CEO of Airtable',
     people: people2,
-    milestone:['42%','$0']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
   {
     Img: img3,
@@ -48,7 +51,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'Frank Slootman',
     Company: 'CEO of Akamai',
     people: people3,
-    milestone:['0%','$0']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
   {
     Img: img4,
@@ -56,7 +60,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'Clay Smith',
     Company: 'CEO of Clay',
     people: people4,
-    milestone:['28%','$0']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
   {
     Img: img5,
@@ -64,7 +69,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'David Kim',
     Company: 'Co-founder, PeakOps',
     people: people5,
-    milestone:['0%','$0']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
   {
     Img: img6,
@@ -72,7 +78,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'Scott Wu',
     Company: 'CEO of Cognition',
     people: people6,
-    milestone:['0%','$0']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
   {
     Img: img7,
@@ -80,7 +87,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'Michael Truell',
     Company: 'CEO of Cursor',
     people: people7,
-    milestone:['0%','$0']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
   {
     Img: img8,
@@ -88,7 +96,8 @@ const CompanyData: CompanyDataType[] = [
     Name: 'Alex Bouaziz',
     Company: 'CEO of Deel',
     people: people8,
-    milestone:['sad', 'asd']
+    number:['250+','$100k'],
+    milestone:['Meeting booked','Pipeline cleared']
   },
 ]
 

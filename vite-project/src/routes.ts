@@ -16,10 +16,10 @@ export default [
   route('pricing/', './Marketing/pages/Pricing/Pricing.tsx'),
   route('about/', './Marketing/pages/About/About.tsx'),
   route('career/', './Marketing/pages/Career/Career.tsx'),
-  route('blogs/', './Marketing/pages/Blogs/Blogs.tsx'),
+  route('framework/', './Marketing/pages/Blogs/Blogs.tsx'),
   route('thank-you/', './Marketing/pages/Auth/ThankYou.tsx'),
   ...(hasSanity
-    ? [route('blogs/:slug/', './Marketing/pages/BlogPost/BlogPost.tsx')]
+    ? [route('framework/:slug/', './Marketing/pages/BlogPost/BlogPost.tsx')]
     : []),
   route('studio', './Marketing/sanity/studio-route.tsx'),
   route('*', './Marketing/pages/NotFound/NotFound.tsx'),

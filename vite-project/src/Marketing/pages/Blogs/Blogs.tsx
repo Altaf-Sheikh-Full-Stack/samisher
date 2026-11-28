@@ -15,11 +15,11 @@ export function meta() {
   return [
     { title },
     { name: 'description', content: description },
-    { tagName: 'link', rel: 'canonical', href: 'https://samisher.com/blogs/' },
+    { tagName: 'link', rel: 'canonical', href: 'https://samisher.com/framework/' },
     { property: 'og:title', content: title },
     { property: 'og:description', content: description },
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://samisher.com/blogs/' },
+    { property: 'og:url', content: 'https://samisher.com/framework/' },
     { property: 'og:site_name', content: 'Samisher' },
     { property: 'og:image', content: FALLBACK_IMAGE },
     { name: 'twitter:card', content: 'summary_large_image' },
@@ -29,15 +29,10 @@ export function meta() {
   ]
 }
 
-
-
-
-
 export default function Blogs() {
-
   return (
     <>
-     <Framework/>
+     <Framework />
     </>
   )
 }

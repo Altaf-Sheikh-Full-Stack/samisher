@@ -1,0 +1,28 @@
+.Blogs {
+  display: flex !important;
+  flex-direction: column;
+  gap: 64px;
+  margin: auto ;
+  padding-block: 50px;
+}
+
+/* Card grid */
+.blogs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 48px 32px;
+}
+
+
+.blogs-intro p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #667085;
+}
+
+.blogs-empty {
+  text-align: center;
+  color: #667085;
+  padding: 48px 0;
+}

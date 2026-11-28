@@ -1,0 +1,23 @@
+.blog-card-link {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  text-decoration: none;
+}
+
+.blog-card-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+}
+
+.blog-card-link h6 {
+  margin: 0;
+  /* font-family: Manrope, Inter, sans-serif !important; */
+  /* color: #d8d8d8 !important; */
+  padding-inline: 15px;
+  line-height: 1.3;
+}

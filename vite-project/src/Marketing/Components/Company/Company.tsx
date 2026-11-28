@@ -11,10 +11,16 @@ const Company = () => {
             {CompanyData.map((value) => (
                 <Container className="Company-Card" key={value.Data}>
                     <Container className="Company-Card-Info-Milestone">
-                        <Text font="Onest" weight="600" textType="H4" color="Brand">{value.milestone[0]}</Text>
-                        <Text font="Onest" weight="600" textType="H4" color="Brand">{value.milestone[1]}</Text>
+                        <Container>
+                            <Text font="Onest" weight="600" textType="H4" color="Black">{value.number[0]}</Text>
+                            <Text  >{value.milestone[0]}</Text>
+                        </Container>
+                        <Container>
+                            <Text font="Onest" weight="600" textType="H4" color="Black">{value.number[1]}</Text>
+                            <Text >{value.milestone[1]}</Text>
+                        </Container>
                     </Container>
-                    <Text font="Geist" color="Black" weight="500" textType="H4">"{value.Data}"</Text>
+                    <Text color="Black" weight="400" textType="H4">"{value.Data}"</Text>
                     <Container className="Company-Card-Info">
 
 
@@ -23,7 +29,7 @@ const Company = () => {
                         <Container className="Company-Card-Info-People">
                             <Image width={40} height={40} lowRes={value.people} highRes={value.people} />
                             <Container>
-                                <Text>{value.Name}</Text>
+                                <Text color="Black">{value.Name}</Text>
                                 <Text>{value.Company}</Text>
                             </Container>
                         </Container>

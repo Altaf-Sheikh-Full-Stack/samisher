@@ -1,4 +1,4 @@
-import { formatDate } from "../../sanity/helpers"
+import { formatDate } from "../../../sanity/helpers"
 
 interface PostCard {
     _id: string

@@ -38,7 +38,7 @@ async function getBlogPaths(): Promise<string[]> {
     )
 
     console.log(`[prerender] Found ${slugs.length} blog post(s) in Sanity`)
-    return slugs.map((slug) => `/blogs/${slug}`)
+    return slugs.map((slug) => `/framework/${slug}`)
   } catch (error) {
     // Fail loudly: deploying without the posts would silently wipe the blog
     // from the site (and look like deleted content to search engines).
@@ -58,12 +58,12 @@ export default {
     const blogPaths = await getBlogPaths()
     if (projectId && blogPaths.length === 0) {
       // Sanity is configured but there are no published, indexable posts.
-      // The /blogs/:slug/ route exports a `loader`, which React Router only
+      // The /framework/:slug/ route exports a `loader`, which React Router only
       // allows when the route has at least one prerendered path — without a
       // path here, the whole build fails with "Invalid route export". The
       // sentinel page renders the "Post not found" state with a noindex
       // meta tag and is linked from nowhere, so it stays invisible.
-      blogPaths.push('/blogs/-')
+      blogPaths.push('/framework/-')
     }
     return [...staticRoutes, ...blogPaths]
   },

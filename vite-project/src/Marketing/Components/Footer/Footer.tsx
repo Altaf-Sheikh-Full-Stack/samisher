@@ -26,7 +26,7 @@ const Footer = () => {
                     <Link to="/about/"><Text color="Dark">About us</Text></Link>
                     <Link to="/pricing/"><Text color="Dark">Pricing</Text></Link>
                     <Link to="/career/"><Text color="Dark">Career</Text></Link>
-                    <Link to="/blogs/"><Text color="Dark">Blogs</Text></Link>
+                    <Link to="/framework/"><Text color="Dark">Blogs</Text></Link>
                 </Container>
                 <Container className="Footer-Right" color="White">
                     <Text textType="H4" color="Black">Trust and safety</Text>

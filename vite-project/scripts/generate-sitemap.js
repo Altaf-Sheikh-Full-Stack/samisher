@@ -28,7 +28,7 @@ const staticRoutes = [
   { path: '/pricing/', changefreq: 'monthly', priority: '0.9' },
   { path: '/about/', changefreq: 'monthly', priority: '0.6' },
   { path: '/career/', changefreq: 'monthly', priority: '0.5' },
-  { path: '/blogs/', changefreq: 'weekly', priority: '0.8' },
+  { path: '/framework/', changefreq: 'weekly', priority: '0.8' },
 ]
 
 async function getBlogUrls() {
@@ -76,7 +76,7 @@ async function main() {
 
   const postUrls = posts.map(
     ({ slug, lastmod }) => `  <url>
-    <loc>${SITE_URL}/blogs/${slug}/</loc>
+    <loc>${SITE_URL}/framework/${slug}/</loc>
     ${lastmod ? `<lastmod>${isoDate(lastmod)}</lastmod>` : ''}
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

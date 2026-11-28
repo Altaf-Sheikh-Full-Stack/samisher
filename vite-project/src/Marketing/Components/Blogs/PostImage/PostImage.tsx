@@ -1,4 +1,4 @@
-import { urlFor } from "../../sanity/helpers"
+import { urlFor } from "../../../sanity/helpers"
 
 
 const FALLBACK_IMAGE = 'https://samisher.com/S.svg'
