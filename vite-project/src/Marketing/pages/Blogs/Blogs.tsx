@@ -1,5 +1,4 @@
 import { Link, useLoaderData } from 'react-router'
-import Banner from '../../Components/Banner/Banner'
 import Navbar from '../../Components/Navbar/Navbar'
 // import CTA from '../../Components/CTA/CTA'
 import Footer from '../../Components/Footer/Footer'

@@ -1,0 +1,54 @@
+.AuthPage {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  background: #f7f8fa;
+}
+
+.AuthCard {
+  width: min(100%, 480px);
+  padding: 40px;
+  border: 1px solid #e6e8ed;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgb(23 32 51 / 8%);
+  text-align: center;
+}
+
+.AuthCard h1 {
+  margin: 0;
+  color: #172033;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  letter-spacing: -0.04em;
+}
+
+.AuthCard p {
+  margin: 16px 0 24px;
+  color: #586174;
+  line-height: 1.6;
+}
+
+.AuthCard a {
+  display: inline-block;
+  color: #172033;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+.AuthCard-Action {
+  border: 0;
+  background: transparent;
+  color: #172033;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 480px) {
+  .AuthCard {
+    padding: 32px 24px;
+  }
+}

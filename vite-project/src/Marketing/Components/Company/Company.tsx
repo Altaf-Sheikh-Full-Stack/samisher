@@ -1,9 +1,7 @@
 import Text from "../../../Design/Texts/Text";
 import CompanyData from "./CompanyData";
-import Box from "../../../Design/Container/Box/Box";
 import "./Company.css";
 import Container from "../../../Design/Container/Container";
-import PeopleImage from "./People";
 import Image from "../../../Design/Img/Img";
 
 

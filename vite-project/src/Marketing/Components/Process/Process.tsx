@@ -1,5 +1,5 @@
-import { useState, type CSSProperties, type KeyboardEvent, } from 'react'
-import Button from '../../../Design/Button/Button'
+import { useState, type KeyboardEvent, } from 'react'
+
 import Box from '../../../Design/Container/Box/Box'
 import Text from '../../../Design/Texts/Text'
 import ProcessData from './ProcessData'

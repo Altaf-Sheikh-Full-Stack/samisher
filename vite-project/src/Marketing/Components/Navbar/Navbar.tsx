@@ -11,12 +11,17 @@ import { services } from '../Stack/StackData'
 import logo from '/A.svg'
 import Image from '../../../Design/Img/Img'
 import Container from '../../../Design/Container/Container'
+import { getWorkOSSignUpUrl } from '../../pages/Auth/workos'
 
 
 const Navbar = () => {
     const [mobileOpen, setMobileOpen] = useState(false)
     const [mobileServices, setMobileServices] = useState(false)
     // const [activeService, setActiveService] = useState<number | null>(null)
+
+    const startRegistration = () => {
+        window.location.assign(getWorkOSSignUpUrl(window.location.origin))
+    }
 
     return (
         <Container className="Navbar" color='White'  >
@@ -66,6 +71,7 @@ const Navbar = () => {
             <Container className='Navbar-Mobile-Button-Container'>
                 <Box className='Navbar-Buttons'  >
                     <Button style={{}} size='Large' variant='Secondary'>Login</Button>
+                    <Button size='Large' onClick={startRegistration}>Register</Button>
                     <Button rounded='Round' size='Large'><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button>
                 </Box>
 
@@ -125,6 +131,16 @@ const Navbar = () => {
                     <NavLink to="/pricing/" onClick={() => setMobileOpen(false)}>
                         <Text color='Black'>Pricing</Text>
                     </NavLink>
+                    <button
+                        type="button"
+                        className="Navbar-MobileRegister"
+                        onClick={() => {
+                            setMobileOpen(false)
+                            startRegistration()
+                        }}
+                    >
+                        <Text color='Black'>Register</Text>
+                    </button>
                 </Section>
             )}
 

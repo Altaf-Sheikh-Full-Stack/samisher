@@ -253,7 +253,24 @@
     transition: background 150ms ease;
   }
 
+  .Navbar-MobileRegister {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+    padding: 12px 14px;
+    border-radius: 8px;
+    transition: background 150ms ease;
+  }
+
   .Navbar-MobileMenu a:hover {
+    background: rgba(17, 24, 39, 0.05);
+  }
+
+  .Navbar-MobileRegister:hover {
     background: rgba(17, 24, 39, 0.05);
   }
 
@@ -307,4 +324,3 @@
     padding-left: 26px;
   }
 }
-

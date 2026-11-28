@@ -1,7 +1,3 @@
-import Banner from "../../Components/Banner/Banner"
-import Navbar from "../../Components/Navbar/Navbar"
-import About from "../../Components/About/About"
-import Footer from "../../Components/Footer/Footer"
 import CustomerSuccess from "../../Layout/CustomerSuccess/CustomerSuccess"
 
 export function meta() {
