@@ -1,58 +1,91 @@
-// import Button from "../../../Design/Button/Button";
-// import Box from "../../../Design/Container/Box/Box";
-// import Section from "../../../Design/Container/Section/Section";
-// import Text from "../../../Design/Texts/Text";
-// import "./CTA.css";
-// import img1 from '../../../assets/CTA/image (16).png'
-// import img2 from '../../../assets/CTA/image (17).png'
-// import img3 from '../../../assets/CTA/image (18).png'
-// import img4 from '../../../assets/CTA/image (19).png'
+import Button from "../../../Design/Button/Button";
+import Box from "../../../Design/Container/Box/Box";
+import Text from "../../../Design/Texts/Text";
+import "./CTA.css";
+
+import img1 from '../../../assets/People/image 125.webp'
+import img2 from '../../../assets/People/image 126.webp'
+import img3 from '../../../assets/People/image 127.webp'
+import img4 from '../../../assets/People/image 128.webp'
+import Container from "../../../Design/Container/Container";
+
+import Bot1 from '../../../assets/Hero/Bot/Component 23.svg'
+import Bot2 from '../../../assets/Hero/Bot/Component 24.svg'
+import Bot3 from '../../../assets/Hero/Bot/Component 25.svg'
+import Bot4 from '../../../assets/Hero/Bot/Component 26.svg'
 
 
-// const CTA = () => {
-//     return (
-//         <Section className="CTA" variant="Secondary" rounded="Bubble">
-//             <Box variant="Secondary" className="CTA-Left">
-//                 <Text color="White" textType="H2">
-//                     Turn your pipeline into a predictable growth channel.
-//                 </Text>
-//                 <Text textType="Text" color="Lite">
-//                     Get a clear plan for the right prospects, message, and meeting volume—before you commit to a campaign.
-//                 </Text>
-//             </Box>
-//             <Box variant="White" className="CTA-Right" >
-//                 <Box>
-//                     <Text textType="H4" weight="500">Starting at </Text>
-//                     <Text color="Brand" textType="H2" weight="800">$7</Text>
-//                     <Text textType="H4" weight="500">Per qualified meeting</Text>
-//                     <Text color="Dark">Every meeting has a price. You only pay when it's booked.</Text>
-//                 </Box>
-//                 <Box className="CTA-Right-Info">
-//                     <Text >🧲 Lead generation</Text>
-//                     <Text>📊 Intent manager</Text>
-//                     <Text>📅 Meeting booking</Text>
-//                     <Text>🎯 Closer service</Text>
-//                     <Text>💰 Collection service</Text>
-//                 </Box>
-//                 <Box>
-//                     <Button rounded="Bubble"><a style={{color:'white', textDecoration:'none'}} href="https://cal.com/samisher/meeting" target="_blank" rel="noopener noreferrer">Book your free strategy call →</a></Button>
-//                 </Box>
-//                 <Box className="CTA-Right-Reviews">
-//                     <Box className="CTA-Right-Reviews-Imgs">
-//                         <img src={img1} alt="" loading="lazy" decoding="async" />
-//                         <img src={img2} alt="" loading="lazy" decoding="async" />
-//                         <img src={img3} alt="" loading="lazy" decoding="async" />
-//                         <img src={img4} alt="" loading="lazy" decoding="async" />
-//                     </Box>
-//                     <Box>
-//                         <Text>✦✦✦✦✦</Text>
-//                         <Text>Rated 4.9 out of 5 (+125 Verified Reviews)</Text>
-//                     </Box>
-//                 </Box>
-//             </Box>
-           
-//         </Section>
-//     );
-// };
+import Human1 from '../../../assets/Hero/Humen/frame_2_1x.webp'
+import Human2 from '../../../assets/Hero/Humen/frame_3_1x.webp'
+import Human3 from '../../../assets/Hero/Humen/frame_4_1x.webp'
+import Human4 from '../../../assets/Hero/Humen/frame_5_1x.webp'
 
-// export default CTA;
+
+
+const CTA = () => {
+    return (
+        <Container className="CTA-Box">
+        <Container className="CTA" color="Secondary" >
+            <Container color="Secondary" className="CTA-Left">
+                <Text color="Black"  font="Geist" textType="H2">
+                    Free Trial + $500 Free Credit
+                </Text>
+                <Text textType="Text" color="Dark">
+                    Get a clear plan for the right prospects, message, and meeting volume—before you commit to a campaign.
+                </Text>
+            </Container>
+            <Box variant="White" className="CTA-Right" >
+                <Box>
+                    <Text color="Black" font="Onest" textType="H2" weight="800">$99<span style={{fontSize:'18px', fontWeight:'400'}}>/Campaign</span></Text>                    
+                </Box>
+                <Box className="CTA-Right-Info">
+                    <Container className="Price-Left-Child-1">
+                        <Container className="Price-Left-Child-1-Child" >
+                            <img src={Bot1} alt="" width={18} />
+                            <img src={Bot2} alt="" width={18} />
+                            <img src={Bot3} alt="" width={18} />
+                            <img src={Bot4} alt="" width={18} />
+                        </Container>
+                        <Text textType="Text" font="Geist" weight="500" color="Black">Million of Agents</Text>
+                    </Container>
+                     <Container className="Price-Left-Child-2">
+                        <Container className="Price-Left-Child-2-Child" >
+                            <img src={Human1} alt="" width={18} />
+                            <img src={Human2} alt="" width={18} />
+                            <img src={Human3} alt="" width={18} />
+                            <img src={Human4} alt="" width={18} />
+                        </Container>
+                        <Text textType="Text" font="Geist" weight="500" color="Black">Globle SDRs</Text>
+                    </Container>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; Outreach from 100+ Channels</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; USA, UK, Australia focused</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; (Email + Call + Ads + Reffreal + Social)</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; Unlimited warm leads</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; $0 Upfront</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; $0 Montly or anually</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; Dedicated sales Team</Text>
+                    <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; 24/7 Support</Text>
+                </Box>
+                <Box>
+                    <Button size="Large">Start Campaign</Button>
+                </Box>
+                <Box className="CTA-Right-Reviews">
+                    <Box className="CTA-Right-Reviews-Imgs">
+                        <img src={img1} alt="" loading="lazy" decoding="async" />
+                        <img src={img2} alt="" loading="lazy" decoding="async" />
+                        <img src={img3} alt="" loading="lazy" decoding="async" />
+                        <img src={img4} alt="" loading="lazy" decoding="async" />
+                    </Box>
+                    <Box>
+                        <Text textType="H6">✦✦✦✦✦</Text>
+                        <Text textType="Text" color="Dark">Loved by 25+ founders</Text>
+                    </Box>
+                </Box>
+            </Box>
+
+        </Container>
+        </Container>
+    );
+};
+
+export default CTA;

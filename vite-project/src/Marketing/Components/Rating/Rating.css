@@ -41,15 +41,19 @@
 
 
 @media (max-width: 600px) {
-  .Rating {
-    /* padding: 4px; */
-  }
-  .Rating-Imgs img {
-    width: 30px;
-    height: 30px;
-  }
+.Rating-Imgs div > img {
+  width: 30px;
+  height: 30px;
+  
+}
 
-  .Rating-Info-Text p {
-    font-size: 10px !important;
-  }
+.Rating-Imgs div{
+ margin-right: -20px !important;
+}
+
+.Rating{
+  gap: 20px;
+}
+
+
 }

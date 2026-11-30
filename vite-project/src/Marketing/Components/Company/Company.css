@@ -1,7 +1,7 @@
 .Company {
    display: flex;
   gap: 1em;
-  overflow-x: hidden;
+  overflow-x: scroll;
   /* width: 100%; */
   padding: 20px;
 }
@@ -9,7 +9,7 @@
 .Company-Card{
   display: flex;
   flex-direction: column;
-  flex: 0 0 40%;
+  flex: 0 0 clamp(30%, calc(768px - 10%), 90%);
   padding: 40px;
   scroll-snap-align: start;
   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px !important;
@@ -41,3 +41,10 @@
   border-radius: 50%;
   
 }
+
+
+/* @media screen and (max-width: 900px) {
+  .Company-Card{
+    flex: 0 0 60%;
+  }
+} */

@@ -1,5 +1,6 @@
+import CTA from "../../Components/CTA/CTA"
 import Navbar from "../../Components/Navbar/Navbar"
-import Price from "../../Components/Price/Price"
+// import Price from "../../Components/Price/Price"
 
 // import Pricing from "../../Components/Pricing/Pricing"
 import './Pricing.css'
@@ -12,7 +13,7 @@ const PricingLayout = () => {
                 <Navbar />
             </div>
             <div>
-                <Price/>
+                <CTA/>
           
             </div>
         </div>

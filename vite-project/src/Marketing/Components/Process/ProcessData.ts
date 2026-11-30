@@ -1,7 +1,9 @@
-import find from '../../../assets/Process/SCOUT/Component 125.svg'
-import intent from '../../../assets/Process/SCOUT/Component 126.svg'
+// import find from '../../../assets/Process/SCOUT/Component 125.svg'
+// import intent from '../../../assets/Process/SCOUT/Component 126.svg'
 import verify from '../../../assets/Process/SCOUT/Component 127.png'
 
+import Revenue from '../../../assets/Hero/Process/component_144 (1).webp'
+import Outreach from '../../../assets/Hero/Process/component_143.webp'
 
 
 
@@ -9,7 +11,7 @@ import verify from '../../../assets/Process/SCOUT/Component 127.png'
 interface ProcessData {
     name: string
     title: string
-    body: string
+    body: [string, string, string]
     img: [string]
     alt: [string]
 }
@@ -18,29 +20,29 @@ interface ProcessData {
 
 const ProcessData: ProcessData[] = [
     {
-        name: 'Revenue First approach',
-        title: 'Revenue - Metric we care',
-        body: 'da',
-        img: [intent],
+        name: 'Increase Revenue',
+        title: 'Revenue is the only metric we care',
+        body: ['dub','cub', 'sub8'],
+        img: [Revenue],
         alt: ['AI-powered lead generation workflow'],
     },
 
+   
+
     {
-        name: 'Scale to $10M/ Month',
+        name: 'Reduce cost',
+        title: 'Capturer revenue from 100s of sources',
+        body: ['dub','cub', 'sub8'],
+        img: [Outreach],
+        alt: ['AI-powered lead generation workflow'],
+    },
+ {
+        name: 'Save Time',
         title: 'Scale to $1M/ Month',
-        body: 'da',
+        body: ['dub','cub', 'sub8'],
         img: [verify],
         alt: ['AI-powered lead generation workflow'],
     },
-
-    {
-        name: 'Multi-Channel Revenue',
-        title: 'Multi-Channel Revenue',
-        body: 'da',
-        img: [find],
-        alt: ['AI-powered lead generation workflow'],
-    },
-
 
     // {
     //     name: 'COLLECTOR',

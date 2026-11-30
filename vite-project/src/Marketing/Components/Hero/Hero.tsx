@@ -7,6 +7,7 @@ import Process from "../Process/Process";
 import img5 from '../../../assets/Hero/Component 27.svg'
 
 
+
 const Hero = () => {
     return (
         <Container className="Home" color="Secondary">
@@ -36,6 +37,7 @@ const Hero = () => {
                 </Container>
             </Container>
             <Process />
+            {/* <Statistics/> */}
         </Container>
     );
 };

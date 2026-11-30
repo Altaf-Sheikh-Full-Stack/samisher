@@ -69,3 +69,33 @@
 .Price-Left-Child-2-Child img:hover {
   transform: scale(1.1);
 }
+
+
+@media screen and (max-width: 900px) {
+  .Price-Left{
+    width: 100%;
+  }
+  .Price-Right{
+    width: 100%;
+  }
+  .Price-Box {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
+
+
+@media screen and (max-width: 600px) {
+  .Price-Left{
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+  }
+  .Price-Right{
+    width: 100%;
+  }
+  .Price-Box {
+    flex-direction: column;
+    padding: 20px;
+  }
+}

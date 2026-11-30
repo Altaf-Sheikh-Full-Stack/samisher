@@ -2,9 +2,8 @@
   display: flex !important;
   flex-direction: column;
   gap: 26px;
-  /* text-align: center !important; */
   justify-content: center !important;
-  padding: 100px;
+  padding: clamp(20px, 5vw, 100px);
 
   background-image: url('../../../assets/Hero/wCe1qYzT9fRwqqxgUVgwEdpxbs.avif');
   background-size: cover;
@@ -147,7 +146,7 @@
   object-fit: contain;
 }
 
-@media (max-width: 520px) {
+/* @media (max-width: 520px) {
   .Hero-Text-Main {
     padding: 20px;
   }
@@ -173,4 +172,4 @@
     height: 15px;
     width: 15px;
   }
-}
+} */
