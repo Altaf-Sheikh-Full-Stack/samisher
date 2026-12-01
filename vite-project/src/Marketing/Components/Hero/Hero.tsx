@@ -12,7 +12,7 @@ const Hero = () => {
     return (
         <Container className="Home" color="Secondary">
             <Container className="Hero-Text-Img-box">
-            <img className="" src={img5} alt="" />
+                <img className="" src={img5} alt="" />
             </Container>
 
             <Container color="Transparent" className="Hero-Text">
@@ -21,19 +21,24 @@ const Hero = () => {
                     <Text textType="H1" font="Onest" weight="700" color="White">
                         Sell to SMBs?  Done for you.
                     </Text> <br />
-                    
-                    <Text textType="H5" font="Roboto" color="Lite" weight="400"><span style={{color:'gold'}}>✦</span>  &nbsp; Revenue focus sales engine. <br /><span style={{color:'wheat'}}>✦</span> &nbsp; 100% Done for you outbound. <br /><span style={{color:'pink'}}>✦</span> &nbsp; Pay when you get paid</Text>
+
+                    <Text textType="H5" font="Roboto" color="Lite" weight="400"><span style={{ color: 'gold' }}>✦</span>  &nbsp; Revenue focus sales engine. <br /><span style={{ color: 'wheat' }}>✦</span> &nbsp; 100% Done for you outbound. <br /><span style={{ color: 'pink' }}>✦</span> &nbsp; Pay when you get paid</Text>
                     <br /> <br />
-                    <Button size="Large" rounded="Round">
-                        <a
-                            style={{ color: "white", textDecoration: "none" }}
-                            href="https://cal.com/samisher/demo"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            Start 14 day trial
-                        </a>
-                    </Button>
+                    <Container className="Hero-Text-Buttons" color="Transparent">
+                        <Button size="Large" rounded="Round">
+                            <a
+                                style={{ color: "white", textDecoration: "none" }}
+                                href="https://cal.com/samisher/demo"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Launch Campaign
+                            </a>
+
+                        </Button>
+                        <Text color="Lite">$200 free Credit</Text>
+                    </Container>
+
                 </Container>
             </Container>
             <Process />

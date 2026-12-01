@@ -28,6 +28,15 @@
   outline: 2px solid white !important;
 }
 
+.Hero-Text-Buttons{
+  display: flex;
+  gap: 10px;
+ /* justify-content: center; */
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+
 .Hero-Text-Img-box img {
   z-index: 1;
   object-fit: cover;

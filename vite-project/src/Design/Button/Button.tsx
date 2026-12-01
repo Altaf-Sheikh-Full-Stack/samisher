@@ -9,6 +9,8 @@ type Shadow = "True" | "False"
 interface ButtonProps {
     variant?: Variant;
     children: React.ReactNode;
+    type?: "button" | "submit" | "reset";
+    "aria-label"?: string;
     rounded?: Rounded;
     onClick?: React.MouseEventHandler<HTMLButtonElement>;
     className?: string;
@@ -76,6 +78,8 @@ const roundedConf: Record<Rounded, { borderRadius: number }> = {
 const Button = ({
     variant = "Primary",
     children,
+    type,
+    "aria-label": ariaLabel,
     rounded = "Round",
     onClick,
     className,
@@ -112,6 +116,8 @@ const Button = ({
             <button
                 className={`Button${dimOnHover ? "" : " Button--no-dim"}${className ? ` ${className}` : ""}`}
                 style={{ ...styles, ...style }}
+                type={type}
+                aria-label={ariaLabel}
                 onClick={onClick}
                 disabled={disabled}
             >

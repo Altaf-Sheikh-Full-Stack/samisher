@@ -11,7 +11,7 @@ import Image from '../../../Design/Img/Img'
 
 const Process = () => {
     const [activeIndex, setActiveIndex] = useState(0)
-    
+
     const [activePoint, setActivePoint] = useState<number | null>(0)
     const step = ProcessData[activeIndex]
     const ImageHigh = activePoint === null ? step.img[0] : (step.img[activePoint] ?? step.img[0])
@@ -43,16 +43,16 @@ const Process = () => {
                             role="tab"
                             data-step={item.name}
                             className={`Process-Tab${index === activeIndex ? ' is-active' : ''}`}
-                        
+
                             aria-selected={index === activeIndex}
                             aria-controls="process-panel"
                             id={`process-tab-${item.name}`}
                             tabIndex={index === activeIndex ? 0 : -1}
                             onClick={() => selectStep(index)}
                         >
-                           
-                             {item.name}
-                            
+
+                            {item.name}
+
                         </button>
                     ))}
                 </div>
@@ -67,11 +67,15 @@ const Process = () => {
 
                         <Box className="Process-Info" variant="Transparent">
                             <Container color='Transparent'>
-                                <Text textType="H4" weight='400' color="Black" font='Geist'>{step.title}</Text>
+                                <Text textType="H3" weight='500' color="Black" font='Geist'>{step.title}</Text>
+                                <Text textType="H5" weight='400' color="Dark" font='Roboto'>{step.body}</Text>
+                                {step.point.map((point, index) => (
+                                    <Text textType="H6" weight='400' color="Black" font='Roboto'> ✦&nbsp; {point}</Text>
+                                ))}
                             </Container>
                         </Box>
                         <Box className="Process-Img">
-                            <Image highRes={step.img[0]} lowRes={ImageHigh} alt={Alt}/>
+                            <Image highRes={step.img[0]} lowRes={ImageHigh} alt={Alt} />
 
                         </Box>
 

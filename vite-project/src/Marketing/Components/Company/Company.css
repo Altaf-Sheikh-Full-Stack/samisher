@@ -1,9 +1,56 @@
+.Company-Carousel {
+  width: 100%;
+}
+
+.Company-Controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 0 20px;
+  margin-top: 12px;
+}
+
+.Company-Controls .Company-Control {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid #d1d5db;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #111827;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.Company-Controls .Company-Control:hover {
+  background: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.Company-Controls .Company-Control:focus-visible {
+  outline: 3px solid #c4b5fd;
+  outline-offset: 2px;
+}
+
+.Company-Control span {
+  font-size: 30px;
+  line-height: 1;
+}
+
 .Company {
-   display: flex;
+  display: flex;
   gap: 1em;
-  overflow-x: scroll;
-  /* width: 100%; */
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 20px;
+  scroll-behavior: smooth;
   padding: 20px;
+  scrollbar-width: none;
+}
+
+.Company::-webkit-scrollbar {
+  display: none;
 }
 
 .Company-Card{
@@ -12,7 +59,7 @@
   flex: 0 0 clamp(30%, calc(768px - 10%), 90%);
   padding: 40px;
   scroll-snap-align: start;
-  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px !important;
+  box-shadow: rgba(50, 50, 105, 0.15) 0px 2px 5px 0px, rgba(0, 0, 0, 0.05) 0px 1px 1px 0px !important;
   justify-content: space-between;
   gap: 50px ;
   border-radius: 20px;

@@ -124,7 +124,7 @@
 
 
 .Process-Info {
-  width: 30%;
+  width: 50%;
   flex-direction: column;
   justify-content: space-around;
   gap: 8px;
@@ -157,7 +157,7 @@
 }
 
 .Process-Img {
-  width: 70%;
+  width: 50%;
   min-height: 280px;
   overflow: hidden;
   background: #e5e7eb;

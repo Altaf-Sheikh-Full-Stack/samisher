@@ -5,13 +5,14 @@ import verify from '../../../assets/Process/SCOUT/Component 127.png'
 import Revenue from '../../../assets/Hero/Process/component_144 (1).webp'
 import Outreach from '../../../assets/Hero/Process/component_143.webp'
 
-
+import res from '../../../assets/Hero/Process/component_149.webp'
 
 
 interface ProcessData {
     name: string
     title: string
-    body: [string, string, string]
+    body: string
+    point: string[]
     img: [string]
     alt: [string]
 }
@@ -21,28 +22,29 @@ interface ProcessData {
 const ProcessData: ProcessData[] = [
     {
         name: 'Increase Revenue',
-        title: 'Revenue is the only metric we care',
-        body: ['dub','cub', 'sub8'],
-        img: [Revenue],
+        title: 'Increase Revenue',
+        body:'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
+        point: ['Win more deals', 'Grow MRR revenue', ],
+        img: [res],
         alt: ['AI-powered lead generation workflow'],
     },
 
-   
 
-    {
-        name: 'Reduce cost',
-        title: 'Capturer revenue from 100s of sources',
-        body: ['dub','cub', 'sub8'],
-        img: [Outreach],
-        alt: ['AI-powered lead generation workflow'],
-    },
- {
-        name: 'Save Time',
-        title: 'Scale to $1M/ Month',
-        body: ['dub','cub', 'sub8'],
-        img: [verify],
-        alt: ['AI-powered lead generation workflow'],
-    },
+
+    // {
+    //     name: 'Reduce cost',
+    //     title: 'Capturer revenue from 100s of sources',
+    //     body: ['dub', 'cub', 'sub8'],
+    //     img: [Outreach],
+    //     alt: ['AI-powered lead generation workflow'],
+    // },
+    // {
+    //     name: 'Save Time',
+    //     title: 'Scale to $1M/ Month',
+    //     body: ['dub', 'cub', 'sub8'],
+    //     img: [verify],
+    //     alt: ['AI-powered lead generation workflow'],
+    // },
 
     // {
     //     name: 'COLLECTOR',
