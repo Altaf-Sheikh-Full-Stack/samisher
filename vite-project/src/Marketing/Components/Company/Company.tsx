@@ -40,7 +40,7 @@ const Company = () => {
                         </Container>
                         <Text color="Black" weight="400" textType="H4">"{value.Data}"</Text>
                         <Container className="Company-Card-Info">
-                            <Image width={100} lowRes={value.Img} highRes={value.Img} />
+                            {/* <Image width={100} lowRes={value.Img} highRes={value.Img} /> */}
                             <Container className="Company-Card-Info-People">
                                 <Image width={40} height={40} lowRes={value.people} highRes={value.people} />
                                 <Container>
