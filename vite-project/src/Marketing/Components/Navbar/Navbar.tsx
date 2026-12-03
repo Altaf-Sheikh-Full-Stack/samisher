@@ -7,22 +7,24 @@ import Box from '../../../Design/Container/Box/Box'
 import Text from '../../../Design/Texts/Text'
 import { NavLink } from "react-router";
 // import ServicesMenu from './ServicesMenu'
-import { services } from '../Stack/StackData'
+
 import logo from '/A.svg'
 import Image from '../../../Design/Img/Img'
 import Container from '../../../Design/Container/Container'
 import { getWorkOSSignUpUrl } from '../../pages/Auth/workos'
 
 
+
 const Navbar = () => {
     const [mobileOpen, setMobileOpen] = useState(false)
-    const [mobileServices, setMobileServices] = useState(false)
+    // const [mobileServices, setMobileServices] = useState(false)
     // const [activeService, setActiveService] = useState<number | null>(null)
 
     const startRegistration = () => {
         window.location.assign(getWorkOSSignUpUrl(window.location.origin))
     }
 
+  
     return (
         <Container className="Navbar" color='White'  >
 
@@ -71,12 +73,13 @@ const Navbar = () => {
             <Container className='Navbar-Mobile-Button-Container'>
                 <Box className='Navbar-Buttons'  >
                     {/* <Button style={{}} size='Large' variant='Secondary'>Login</Button> */}
-                    <Button size='Large' onClick={startRegistration}>Dashboard</Button>
+                   
+                    <Button  size='Large' onClick={startRegistration}>Register</Button>
                     {/* <Button rounded='Round' size='Large'><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button> */}
                 </Box>
 
                 <Box className={`Navbar-ButtonsMobile`}  >
-                    <Button  onClick={startRegistration}>Dashboard</Button>
+                    <Button  onClick={startRegistration}>Register</Button>
                     {/* <Button style={{}} variant='Secondary'>Login</Button> */}
                     {/* <Button rounded='Round' ><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button> */}
                 </Box>
@@ -94,7 +97,7 @@ const Navbar = () => {
             </Container>
             {mobileOpen && (
                 <Section className='Navbar-MobileMenu' variant='Transparent'>
-                    <div className="Navbar-MobileGroup">
+                    {/* <div className="Navbar-MobileGroup">
                         <button
                             type="button"
                             className={`Navbar-MobileServiceHead ${mobileServices ? 'is-open' : ''}`}
@@ -121,18 +124,18 @@ const Navbar = () => {
                                 ))}
                             </div>
                         )}
-                    </div>
+                    </div> */}
 
                     <NavLink to="/about/" onClick={() => setMobileOpen(false)}>
-                        <Text color='Black'>Customer success</Text>
+                        <Text color='Black' textType='H6'>Customer success</Text>
                     </NavLink>
                     <NavLink to="/framework/" onClick={() => setMobileOpen(false)}>
-                        <Text color='Black'>Framework</Text>
+                        <Text color='Black' textType='H6'>Framework</Text>
                     </NavLink>
                     <NavLink to="/pricing/" onClick={() => setMobileOpen(false)}>
-                        <Text color='Black'>Pricing</Text>
+                        <Text color='Black' textType='H6'>Pricing</Text>
                     </NavLink>
-                    <button
+                    {/* <button
                         type="button"
                         className="Navbar-MobileRegister"
                         onClick={() => {
@@ -141,7 +144,7 @@ const Navbar = () => {
                         }}
                     >
                         <Text color='Black'>Register</Text>
-                    </button>
+                    </button> */}
                 </Section>
             )}
 

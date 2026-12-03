@@ -1,18 +1,18 @@
 // import find from '../../../assets/Process/SCOUT/Component 125.svg'
 // import intent from '../../../assets/Process/SCOUT/Component 126.svg'
-import verify from '../../../assets/Process/SCOUT/Component 127.png'
-
-import Revenue from '../../../assets/Hero/Process/component_144 (1).webp'
-import Outreach from '../../../assets/Hero/Process/component_143.webp'
 
 import res from '../../../assets/Hero/Process/component_149.webp'
-
+import userimg from '../../../assets/People/image 132.webp'
 
 interface ProcessData {
     name: string
     title: string
     body: string
     point: string[]
+    testimonial: string
+    userimg: string
+    username: string
+    userrole: string
     img: [string]
     alt: [string]
 }
@@ -22,12 +22,29 @@ interface ProcessData {
 const ProcessData: ProcessData[] = [
     {
         name: 'Increase Revenue',
-        title: 'Increase Revenue',
+        title: 'Grow Revenue',
         body:'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
-        point: ['Win more deals', 'Grow MRR revenue', ],
+        point: ['Win more deals', 'Grow MRR revenue',   ],
+        testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
+        userimg: userimg,
+        username: 'John Doe',
+        userrole: 'Sales Director',
         img: [res],
         alt: ['AI-powered lead generation workflow'],
     },
+
+    //    {
+    //     name: 'Reduce cost',
+    //     title: 'Reduce cost',
+    //     body:'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
+    //     point: ['Win more deals', 'Grow MRR revenue', ],
+    //     testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
+    //     userimg: userimg,
+    //     username: 'John Doe',
+    //     userrole: 'Sales Director',
+    //     img: [res],
+    //     alt: ['AI-powered lead generation workflow'],
+    // },
 
 
 

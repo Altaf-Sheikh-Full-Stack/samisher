@@ -39,8 +39,8 @@ const CTA = () => {
                     <Text color="Black" font="Onest" textType="H2" weight="800">$99<span style={{fontSize:'18px', fontWeight:'400'}}>/Campaign</span></Text>                    
                 </Box>
                 <Box className="CTA-Right-Info">
-                    <Container className="Price-Left-Child-1">
-                        <Container className="Price-Left-Child-1-Child" >
+                    <Container className="CTA-Left-Child-1">
+                        <Container className="CTA-Left-Child-2-Child" >
                             <img src={Bot1} alt="" width={18} />
                             <img src={Bot2} alt="" width={18} />
                             <img src={Bot3} alt="" width={18} />
@@ -48,8 +48,8 @@ const CTA = () => {
                         </Container>
                         <Text textType="Text" font="Geist" weight="500" color="Black">Million of Agents</Text>
                     </Container>
-                     <Container className="Price-Left-Child-2">
-                        <Container className="Price-Left-Child-2-Child" >
+                     <Container className="CTA-Left-Child-1">
+                        <Container className="CTA-Left-Child-2-Child" >
                             <img src={Human1} alt="" width={18} />
                             <img src={Human2} alt="" width={18} />
                             <img src={Human3} alt="" width={18} />

@@ -65,15 +65,30 @@ const Process = () => {
                         aria-labelledby={`process-tab-${step.name}`}
                     >
 
-                        <Box className="Process-Info" variant="Transparent">
-                            <Container color='Transparent'>
-                                <Text textType="H3" weight='500' color="Black" font='Geist'>{step.title}</Text>
+                        {/* <Box className="Process-Info" variant="Transparent"> */}
+                        <Container className="Process-Info" color='Transparent'>
+                            <Container className="Process-Info-Heading">
+                                <Text textType="H3" weight='500' color="Black" font='Geist'>{step.title}</Text> 
                                 <Text textType="H5" weight='400' color="Dark" font='Roboto'>{step.body}</Text>
-                                {step.point.map((point, index) => (
-                                    <Text textType="H6" weight='400' color="Black" font='Roboto'> ✦&nbsp; {point}</Text>
+                            </Container>
+                            <Container className="Process-Info-Points">
+                                {step.point.map((point) => (
+                                    <Text textType="Text" weight='400' color="Black" font='Roboto'> ✦&nbsp; {point}</Text>
                                 ))}
                             </Container>
-                        </Box>
+                            <Container className="Process-Info-Testimonial">
+                                <Text textType="H6" weight='400' font='Roboto'><q>{step.testimonial}</q> </Text>
+                                <Container className="Process-Info-Testimonial-User">
+                                    <Image highRes={step.userimg} height={50} lowRes={step.userimg} width={50} />
+                                    <Container className="Process-Info-Testimonial-User-Info">
+                                    <Text textType="H6" weight='400' color="Black" font='Roboto'>{step.username}</Text>
+                                    <Text textType="Text" weight='400'  font='Roboto'>{step.userrole}</Text>
+                                    </Container>
+                                </Container>
+                            </Container>
+
+                        </Container>
+                        {/* </Box> */}
                         <Box className="Process-Img">
                             <Image highRes={step.img[0]} lowRes={ImageHigh} alt={Alt} />
 
