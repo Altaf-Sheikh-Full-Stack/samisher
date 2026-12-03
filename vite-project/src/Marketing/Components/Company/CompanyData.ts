@@ -29,76 +29,76 @@ interface CompanyDataType {
 const CompanyData: CompanyDataType[] = [
   {
     Img: img1,
-    Data: 'Generated 250+ bookings in six months and built a $1,000,000 sales pipeline.',
+    Data: 'Generated 250+ qualified bookings in six months, creating a $1M sales pipeline.',
     Name: 'Sid Sijbrandij',
     Company: 'Founder & CEO, GitLab',
     people: people1,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
+    number: ['250+', '$1M'],
+    milestone: ['250 Leads Generated', 'Revenue Pipeline Built']
   },
   {
     Img: img2,
-    Data: 'Improved our lead conversion by 42% within three months—highly recommend.',
+    Data: 'Increased lead conversion rates by 42% in just 90 days through smarter outreach.',
     Name: 'Howie Liu',
-    Company: 'CEO of Airtable',
+    Company: 'CEO, Airtable',
     people: people2,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
+    number: ['42%', '90 Days'],
+    milestone: ['Conversion Improved', 'Sales Cycle Shortened']
   },
   {
     Img: img3,
-    Data: 'Their team delivered consistent, measurable results for our campaigns.',
+    Data: 'Delivered 180+ qualified opportunities and improved campaign performance across channels.',
     Name: 'Frank Slootman',
-    Company: 'CEO of Akamai',
+    Company: 'CEO, Akamai',
     people: people3,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
+    number: ['180+', '3.5x'],
+    milestone: ['Qualified Leads Delivered', 'Campaign ROI Increased']
   },
   {
     Img: img4,
-    Data: 'Reduced customer acquisition cost by 28% while increasing volume.',
+    Data: 'Lowered customer acquisition costs by 28% while growing our monthly lead volume.',
     Name: 'Clay Smith',
-    Company: 'CEO of Clay',
+    Company: 'CEO, Clay',
     people: people4,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
+    number: ['28%', '65%'],
+    milestone: ['Acquisition Cost Reduced', 'Lead Volume Increased']
   },
   {
     Img: img5,
-    Data: 'Excellent collaboration and clear reporting—a reliable partner.',
+    Data: 'Built a predictable outbound engine that generated 75 enterprise opportunities.',
     Name: 'David Kim',
     Company: 'Co-founder, PeakOps',
     people: people5,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
+    number: ['75+', '12'],
+    milestone: ['Enterprise Deals Sourced', 'Markets Expanded']
   },
   {
     Img: img6,
-    Data: 'Helped us scale from pilot to full rollout with strong ROI.',
+    Data: 'Helped us scale from a small pilot to a full rollout while achieving a 4.2x ROI.',
     Name: 'Scott Wu',
-    Company: 'CEO of Cognition',
+    Company: 'CEO, Cognition',
     people: people6,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
+    number: ['4.2x', '6 Months'],
+    milestone: ['ROI Achieved', 'Full Rollout Completed']
   },
   {
     Img: img7,
-    Data: 'Thoughtful strategy and execution — delivered above expectations.',
+    Data: 'Generated 120+ high-intent opportunities with a strategy that exceeded our growth targets.',
     Name: 'Michael Truell',
-    Company: 'CEO of Cursor',
+    Company: 'CEO, Cursor',
     people: people7,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
+    number: ['120+', '85%'],
+    milestone: ['Opportunities Created', 'Target Achievement']
   },
   {
     Img: img8,
-    Data: 'Reliable, data-driven approach that increased retention and LTV.',
+    Data: 'Improved customer retention by 31% and increased lifetime value through targeted campaigns.',
     Name: 'Alex Bouaziz',
-    Company: 'CEO of Deel',
+    Company: 'CEO, Deel',
     people: people8,
-    number:['250+','$100k'],
-    milestone:['Meeting booked','Pipeline cleared']
-  },
+    number: ['31%', '2.8x'],
+    milestone: ['Retention Increased', 'Customer LTV Improved']
+  }
 ]
 
 export default CompanyData

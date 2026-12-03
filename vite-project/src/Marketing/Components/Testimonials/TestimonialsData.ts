@@ -29,7 +29,7 @@ const TestimonialsData: TestimonialsProps[] = [
         tital:'Built a $1M sales pipeline in just two months through a fully managed outbound sales engine.',
         logo:img1,
         thumbnail:outcome,
-        highlight:['$1M', '50+'],
+        highlight:['$1M', '10+'],
         outcome:['Pipline generated', 'Meeting Booked'],
         userImg:user1,
         userName:'Robert Chvátal',

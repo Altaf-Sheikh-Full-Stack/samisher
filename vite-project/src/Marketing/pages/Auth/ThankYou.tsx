@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import './Auth.css'
 import { getWorkOSSignUpUrl } from './workos'
+import Text from '../../../Design/Texts/Text';
+import Button from '../../../Design/Button/Button';
 
 type CallbackState =
   | { status: 'checking' }
@@ -71,9 +73,14 @@ export default function ThankYou() {
           </>
         ) : (
           <>
-            <h1>Thank you for registering</h1>
-            <p>We’ll connect with you as soon as possible.</p>
-            <a href="/">Back to Samisher</a>
+            <Text textType='H4' weight='500' color='Black' font='Geist' >Complete your setup</Text>
+            <Text>Fill out the required information to complete your setup. (Already filled out? Ignore)</Text>
+            <a href="https://forms.gle/hkx77BabosoTQLTcA" target="_blank" rel="noopener noreferrer">
+              <Button>
+                Complete your setup, Grab your $200 Free Credit
+              </Button>
+
+            </a>
           </>
         )}
       </section>

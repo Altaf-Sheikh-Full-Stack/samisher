@@ -57,7 +57,7 @@ const Price = () => {
                     $99 <span style={{fontSize:'16px', fontWeight:'400'}}>/Campaign</span>
                 </Text>
                 
-                <Button >Start Campaign ($500 Free Credit)</Button>
+                <Button >Start Campaign ($200 Free Credit)</Button>
                 
             </Container>
             </Container>

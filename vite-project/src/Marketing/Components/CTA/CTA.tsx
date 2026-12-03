@@ -19,7 +19,7 @@ import Human1 from '../../../assets/Hero/Humen/frame_2_1x.webp'
 import Human2 from '../../../assets/Hero/Humen/frame_3_1x.webp'
 import Human3 from '../../../assets/Hero/Humen/frame_4_1x.webp'
 import Human4 from '../../../assets/Hero/Humen/frame_5_1x.webp'
-
+import { getWorkOSSignUpUrl } from '../../pages/Auth/workos'
 
 
 const CTA = () => {
@@ -28,7 +28,7 @@ const CTA = () => {
         <Container className="CTA" color="Secondary" >
             <Container color="Secondary" className="CTA-Left">
                 <Text color="Black"  font="Geist" textType="H2">
-                    Free Trial + $500 Free Credit
+                    Free Trial + $200 Free Credit
                 </Text>
                 <Text textType="Text" color="Dark">
                     Get a clear plan for the right prospects, message, and meeting volume—before you commit to a campaign.
@@ -67,7 +67,9 @@ const CTA = () => {
                     <Text textType="Text" font="Geist" weight="500" color="Black">✦ &nbsp; 24/7 Support</Text>
                 </Box>
                 <Box>
-                    <Button size="Large">Start Campaign</Button>
+                    <Button size="Large" onClick={() => window.location.assign(getWorkOSSignUpUrl(window.location.origin))}>
+                        Start Campaign
+                    </Button>
                 </Box>
                 <Box className="CTA-Right-Reviews">
                     <Box className="CTA-Right-Reviews-Imgs">

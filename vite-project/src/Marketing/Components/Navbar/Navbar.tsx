@@ -74,7 +74,7 @@ const Navbar = () => {
                 <Box className='Navbar-Buttons'  >
                     {/* <Button style={{}} size='Large' variant='Secondary'>Login</Button> */}
                    
-                    <Button  size='Large' onClick={startRegistration}>Register</Button>
+                    <Button  size='Large' onClick={startRegistration}>Start with</Button>
                     {/* <Button rounded='Round' size='Large'><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button> */}
                 </Box>
 
