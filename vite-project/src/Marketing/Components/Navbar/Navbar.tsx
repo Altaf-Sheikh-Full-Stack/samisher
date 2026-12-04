@@ -74,12 +74,27 @@ const Navbar = () => {
                 <Box className='Navbar-Buttons'  >
                     {/* <Button style={{}} size='Large' variant='Secondary'>Login</Button> */}
                    
-                    <Button  size='Large' onClick={startRegistration}>Start with</Button>
+                    <Button
+                        className='Navbar-CreditOfferButton'
+                        size='Medium'
+                        dimOnHover={false}
+                        onClick={startRegistration}
+                    >
+                        <span>Get Sales</span>
+                        <span className='Navbar-CreditOfferBadge'>$200 free credit</span>
+                    </Button>
                     {/* <Button rounded='Round' size='Large'><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button> */}
                 </Box>
 
                 <Box className={`Navbar-ButtonsMobile`}  >
-                    <Button  onClick={startRegistration}>Register</Button>
+                    <Button
+                        className='Navbar-CreditOfferButton'
+                        dimOnHover={false}
+                        onClick={startRegistration}
+                    >
+                        <span>Get Sales</span>
+                        <span className='Navbar-CreditOfferBadge'>$200 free credit</span>
+                    </Button>
                     {/* <Button style={{}} variant='Secondary'>Login</Button> */}
                     {/* <Button rounded='Round' ><a style={{ textDecoration: 'none' }} href="https://cal.com/samisher/demo" target="_blank" rel="noopener noreferrer">Book Demo</a></Button> */}
                 </Box>
