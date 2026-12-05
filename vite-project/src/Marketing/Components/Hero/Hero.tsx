@@ -14,7 +14,10 @@ const Hero = () => {
             <Container className="Hero-Text-Img-box">
                 <img className="" src={img5} alt="" />
             </Container>
-
+                        <a href="https://www.tinyshelf.co/?ref=samisher.com" title="Featured on TinyShelf">
+  <img src="https://www.tinyshelf.co/badge/tinyshelf-badge-light-5ca4026a.svg"
+       alt="Featured on TinyShelf" width="150"/>
+</a>
             <Container color="Transparent" className="Hero-Text">
                 <Rating />
                 <Container className="Hero-Text-Main" color="Transparent" >
@@ -36,11 +39,12 @@ const Hero = () => {
                             </a>
 
                         </Button>
-                        <Text color="Lite">$200 free Credit</Text>
+
                     </Container>
 
                 </Container>
             </Container>
+            
             <Process />
             {/* <Statistics/> */}
         </Container>
