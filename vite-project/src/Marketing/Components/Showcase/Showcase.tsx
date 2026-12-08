@@ -34,7 +34,7 @@ const Showcase = () => {
                     </Container>
                     <Container className="Showcase-1-Right-Testimonial">
 
-                        <Text textType="H5" color="Black" font="Geist"> <q>Samisher has been a trusted partner in our growth. Their outbound expertise helped us build a $1M pipeline in just six months. Highly recommended.</q></Text>
+                        <Text textType="H5" color="Black" font="Geist"> ❝Samisher has been a trusted partner in our growth. Their outbound expertise helped us build a $1M pipeline in just six months. Highly recommended.❞</Text>
                         <Container className="Showcase-1-Right-Testimonial-User">
                             <Image highRes={Human1} lowRes={Human1} width={40} height={40} />
                             <Container>
@@ -67,7 +67,7 @@ const Showcase = () => {
                     </Container>
                     <Container className="Showcase-1-Right-Testimonial">
 
-                        <Text textType="H5" color="Black" font="Geist"><q>Samisher has been a trusted partner in our growth. Their outbound expertise helped us build a $1M pipeline in just six months. Highly recommended.</q></Text>
+                        <Text textType="H5" color="Black" font="Geist">❝Samisher has been a trusted partner in our growth. Their outbound expertise helped us build a $1M pipeline in just six months. Highly recommended.❞</Text>
                         <Container className="Showcase-1-Right-Testimonial-User">
                             <Image highRes={Human2} lowRes={Human2} width={40} height={40} />
                             <Container>
@@ -104,7 +104,7 @@ const Showcase = () => {
                     </Container>
                     <Container className="Showcase-1-Right-Testimonial">
 
-                        <Text textType="H5" color="Black" font="Geist"><q>Samisher has been a trusted partner in our growth. Their outbound expertise helped us save a $1M in cost just six months. Highly recommended.</q></Text>
+                        <Text textType="H5" color="Black" font="Geist">❝Samisher has been a trusted partner in our growth. Their outbound expertise helped us save a $1M in cost just six months. Highly recommended.❞</Text>
                         <Container className="Showcase-1-Right-Testimonial-User">
                             <Image highRes={Human3} lowRes={Human3} width={40} height={40} />
                             <Container>

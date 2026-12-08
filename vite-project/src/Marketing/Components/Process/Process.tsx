@@ -68,21 +68,22 @@ const Process = () => {
                         {/* <Box className="Process-Info" variant="Transparent"> */}
                         <Container className="Process-Info" color='Transparent'>
                             <Container className="Process-Info-Heading">
-                                <Text textType="H3" weight='500' color="Black" font='Geist'>{step.title}</Text> 
-                                <Text textType="H5" weight='400' color="Dark" font='Roboto'>{step.body}</Text>
+                                <Text textType="H3" weight='500' color="Black" font='Geist'>{step.title}</Text>
+                                <Text textType="H5" weight='400' color="Dark" font='Roboto'>{step.body}</Text> <br/>
+                                <Container className="Process-Info-Points">
+                                    {step.point.map((point) => (
+                                        <Text textType="Text" weight='400' color="Black" font='Roboto'> ✦&nbsp; {point}</Text>
+                                    ))}
+                                </Container>
                             </Container>
-                            <Container className="Process-Info-Points">
-                                {step.point.map((point) => (
-                                    <Text textType="Text" weight='400' color="Black" font='Roboto'> ✦&nbsp; {point}</Text>
-                                ))}
-                            </Container>
+
                             <Container className="Process-Info-Testimonial">
-                                <Text textType="H6" weight='400' font='Roboto'><q>{step.testimonial}</q> </Text>
-                                <Container className="Process-Info-Testimonial-User">
+                                <Text textType="H6" weight='400' color='Black' >❝{step.testimonial}❞</Text>
+                                <Container className="Process-Info-Testimonial-User" color='Transparent'>
                                     <Image highRes={step.userimg} height={50} lowRes={step.userimg} width={50} />
-                                    <Container className="Process-Info-Testimonial-User-Info">
-                                    <Text textType="H6" weight='400' color="Black" font='Roboto'>{step.username}</Text>
-                                    <Text textType="Text" weight='400'  font='Roboto'>{step.userrole}</Text>
+                                    <Container className="Process-Info-Testimonial-User-Info" color='Transparent'>
+                                        <Text textType="H6" weight='400' color="Black" font='Roboto'>{step.username}</Text>
+                                        <Text textType="Text" weight='400' font='Roboto'>{step.userrole}</Text>
                                     </Container>
                                 </Container>
                             </Container>

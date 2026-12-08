@@ -5,10 +5,15 @@ import "./Hero.css";
 import Rating from "../Rating/Rating";
 import Process from "../Process/Process";
 import img5 from '../../../assets/Hero/Component 27.svg'
-
+import { getWorkOSSignUpUrl } from '../../pages/Auth/workos'
 
 
 const Hero = () => {
+
+    const startRegistration = () => {
+        window.location.assign(getWorkOSSignUpUrl(window.location.origin))
+    }
+
     return (
         <Container className="Home" color="Secondary">
             <Container className="Hero-Text-Img-box">
@@ -24,24 +29,24 @@ const Hero = () => {
 
                     <Text textType="H5" font="Roboto" color="Lite" weight="400"><span style={{ color: 'gold' }}>✦</span>  &nbsp; Revenue focus sales engine. <br /><span style={{ color: 'wheat' }}>✦</span> &nbsp; 100% Done for you outbound. <br /><span style={{ color: 'pink' }}>✦</span> &nbsp; Pay when you get paid</Text>
                     <br /> <br />
-                    <Container className="Hero-Text-Buttons" color="Transparent">
-                        <Button size="Large" rounded="Round">
-                            <a
-                                style={{ color: "white", textDecoration: "none" }}
-                                href="https://cal.com/samisher/demo"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                Launch Campaign
-                            </a>
+                    {/* <Container className="Hero-Text-Buttons" color="Transparent"> */}
+                    
 
+                        <Button
+                            className='Hero-Text-Buttons'
+                            size='Large'
+                            dimOnHover={false}
+                            onClick={startRegistration}
+                        >
+                            <span>Launch Campaign</span>
+                            <span className='Hero-Text-Buttons-Badge'>Pay Per Sale</span>
                         </Button>
 
-                    </Container>
+                    {/* </Container> */}
 
                 </Container>
             </Container>
-            
+
             <Process />
             {/* <Statistics/> */}
         </Container>

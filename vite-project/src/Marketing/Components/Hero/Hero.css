@@ -24,14 +24,35 @@
   /* border-radius: 20px; */
 }
 
+.Hero-Text-Main button {
+  position: relative;
+}
+
+.Hero-Text-Buttons-Badge{
+      position: absolute;
+    /* right: 50%; */
+    bottom: -0.80em;
+    width: 72%;
+    box-sizing: border-box;
+    padding: 0.3em 0.4em;
+    /* transform: translateX(50%); */
+    border-radius: 100px;
+    background: #620eff;
+    color: #ffffff;
+    font-size: 0.8em;
+    font-weight: 400;
+    line-height: 1;
+    /* text-align: center; */
+    /* white-space: nowrap; */
+}
+
 .Hero-Text-Main button:hover {
   outline: 2px solid white !important;
 }
 
-.Hero-Text-Buttons{
+.Hero-Text-Buttons {
   display: flex;
   gap: 10px;
- /* justify-content: center; */
   align-items: center;
   flex-wrap: wrap;
   padding-top: 20px;

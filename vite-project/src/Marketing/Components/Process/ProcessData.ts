@@ -1,7 +1,7 @@
 // import find from '../../../assets/Process/SCOUT/Component 125.svg'
 // import intent from '../../../assets/Process/SCOUT/Component 126.svg'
 
-import res from '../../../assets/Hero/Process/component_149.webp'
+import res from '../../../assets/Hero/Process/component_152.webp'
 import userimg from '../../../assets/People/image 132.webp'
 
 interface ProcessData {
@@ -21,10 +21,10 @@ interface ProcessData {
 
 const ProcessData: ProcessData[] = [
     {
-        name: 'Increase Revenue',
+        name: 'Grow Revenue',
         title: 'Grow Revenue',
-        body:'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
-        point: ['Win more deals', 'Grow MRR revenue',   ],
+        body: 'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
+        point: ['Win more deals', 'Grow MRR revenue',],
         testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
         userimg: userimg,
         username: 'John Doe',
@@ -33,18 +33,31 @@ const ProcessData: ProcessData[] = [
         alt: ['AI-powered lead generation workflow'],
     },
 
-    //    {
-    //     name: 'Reduce cost',
-    //     title: 'Reduce cost',
-    //     body:'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
-    //     point: ['Win more deals', 'Grow MRR revenue', ],
-    //     testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
-    //     userimg: userimg,
-    //     username: 'John Doe',
-    //     userrole: 'Sales Director',
-    //     img: [res],
-    //     alt: ['AI-powered lead generation workflow'],
-    // },
+    {
+        name: 'Reduce cost',
+        title: 'Reduce cost',
+        body: 'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
+        point: ['Win more deals', 'Grow MRR revenue',],
+        testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
+        userimg: userimg,
+        username: 'John Doe',
+        userrole: 'Sales Director',
+        img: [res],
+        alt: ['AI-powered lead generation workflow'],
+    },
+
+    {
+        name: 'Save Time',
+        title: 'Save Time',
+        body: 'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
+        point: ['Win more deals', 'Grow MRR revenue',],
+        testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
+        userimg: userimg,
+        username: 'John Doe',
+        userrole: 'Sales Director',
+        img: [res],
+        alt: ['AI-powered lead generation workflow'],
+    },
 
 
 

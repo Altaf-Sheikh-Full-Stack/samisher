@@ -24,14 +24,14 @@ const Rating = () => {
             <Container className="Rating-Info" color="Transparent" >
                
                 <Container className="Rating-Info-Text" color="Transparent">
-                    <Text color="Lite">Trusted by GTM and Sales Teams </Text>
+                    <Text color="Lite">Highy rated by Sales/GTM</Text>
                 </Container>
                  <Container className="Rating-Stars" color="Transparent">
                     <Container color="Transparent" className="Rating-star-1" >★</Container>
-                    <Container color="Transparent" className="Rating-star-1" >★</Container>
-                    <Container color="Transparent" className="Rating-star-1" >★</Container>
-                    <Container color="Transparent" className="Rating-star-1" >★</Container>
-                    <Container color="Transparent" className="Rating-star-1" >★</Container>
+                    <Container color="Transparent" className="Rating-star-1" >͙͘͡★</Container>
+                    <Container color="Transparent" className="Rating-star-1" >͙͘͡★</Container>
+                    <Container color="Transparent" className="Rating-star-1" >͙͘͡★</Container>
+                    <Container color="Transparent" className="Rating-star-1" >͙͘͡★</Container>
                     <Text color="Lite">(47+)</Text>
                 
                 </Container>
