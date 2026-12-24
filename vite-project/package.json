@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  
   "scripts": {
     "dev": "react-router dev",
     "build": "react-router typegen && tsc -b && npm run generate-sitemap && react-router build && cp build/client/__spa-fallback.html build/client/404.html && npm run ping",
