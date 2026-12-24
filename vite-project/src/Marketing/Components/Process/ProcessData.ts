@@ -56,7 +56,7 @@ const ProcessData: ProcessData[] = [
         userimg: 'Loading...',
         username: 'Loading...',
         userrole: 'Loading...',
-        img: [img2],
+        img: ['Loading'],
         alt: ['Loading...'],
     },
 
