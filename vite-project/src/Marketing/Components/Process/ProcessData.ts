@@ -1,7 +1,8 @@
 // import find from '../../../assets/Process/SCOUT/Component 125.svg'
 // import intent from '../../../assets/Process/SCOUT/Component 126.svg'
 
-import res from '../../../assets/Hero/Process/component_152.webp'
+import img1 from '../../../assets/Hero/Process/component_155.webp'
+import img2 from '../../../assets/Hero/Process/component_153.webp'
 import userimg from '../../../assets/People/image 132.webp'
 
 interface ProcessData {
@@ -13,8 +14,8 @@ interface ProcessData {
     userimg: string
     username: string
     userrole: string
-    img: [string]
-    alt: [string]
+    img: [string, ...string[]]
+    alt: [string, ...string[]]
 }
 
 
@@ -29,35 +30,37 @@ const ProcessData: ProcessData[] = [
         userimg: userimg,
         username: 'John Doe',
         userrole: 'Sales Director',
-        img: [res],
+        img: [img1],
         alt: ['AI-powered lead generation workflow'],
     },
 
     {
         name: 'Reduce cost',
-        title: 'Reduce cost',
-        body: 'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
-        point: ['Win more deals', 'Grow MRR revenue',],
-        testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
-        userimg: userimg,
-        username: 'John Doe',
-        userrole: 'Sales Director',
-        img: [res],
-        alt: ['AI-powered lead generation workflow'],
+        title: 'Loading...',
+        body: 'Loading...',
+        point: ['Loading...',],
+        testimonial: 'Loading...',
+        userimg: 'Loading...',
+        username: 'Loading...',
+        userrole: 'Loading...',
+        img: [img2],
+        alt: ['Loading...'],
     },
 
     {
         name: 'Save Time',
-        title: 'Save Time',
-        body: 'We help your business win more customers, close more deals, and build a predictable stream of revenue.',
-        point: ['Win more deals', 'Grow MRR revenue',],
-        testimonial: 'This solution has transformed our sales process and significantly increased our revenue.',
-        userimg: userimg,
-        username: 'John Doe',
-        userrole: 'Sales Director',
-        img: [res],
-        alt: ['AI-powered lead generation workflow'],
+        title: 'Loading...',
+        body: 'Loading...',
+        point: ['Loading...',],
+        testimonial: 'Loading...',
+        userimg: 'Loading...',
+        username: 'Loading...',
+        userrole: 'Loading...',
+        img: [img2],
+        alt: ['Loading...'],
     },
+
+
 
 
 

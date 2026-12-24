@@ -14,8 +14,8 @@ const Process = () => {
 
     const [activePoint, setActivePoint] = useState<number | null>(0)
     const step = ProcessData[activeIndex]
-    const ImageHigh = activePoint === null ? step.img[0] : (step.img[activePoint] ?? step.img[0])
-    const Alt = activePoint === null ? step.alt[0] : `${step.alt[activePoint]} – ${step.alt[0]}`
+    const ImageHigh = step.img[activePoint ?? 0] ?? step.img[0]
+    const Alt = step.alt[activePoint ?? 0] ?? step.alt[0]
 
     const selectStep = (index: number) => {
         setActiveIndex(index)
@@ -69,7 +69,7 @@ const Process = () => {
                         <Container className="Process-Info" color='Transparent'>
                             <Container className="Process-Info-Heading">
                                 <Text textType="H3" weight='500' color="Black" font='Geist'>{step.title}</Text>
-                                <Text textType="H5" weight='400' color="Dark" font='Roboto'>{step.body}</Text> <br/>
+                                <Text textType="H5" weight='400' color="Dark" font='Roboto'>{step.body}</Text> <br />
                                 <Container className="Process-Info-Points">
                                     {step.point.map((point) => (
                                         <Text textType="Text" weight='400' color="Black" font='Roboto'> ✦&nbsp; {point}</Text>
